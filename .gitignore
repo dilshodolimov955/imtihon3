@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Optional npm cachen
+.npm
+
+# Build folders
+dist/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
