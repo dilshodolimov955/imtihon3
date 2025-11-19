@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+src/db/migrations/*.js
+src/db/seeds/*.js
+
